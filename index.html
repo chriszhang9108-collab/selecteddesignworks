@@ -7,7 +7,7 @@
       name="description"
       content="商业视觉作品选集，涵盖餐饮、产品、旅行与生活方式传播设计。"
     />
-    <meta name="theme-color" content="#11110f" />
+    <meta name="theme-color" content="#F8F7F1" />
     <meta property="og:title" content="Selected Works · 商业视觉作品选集" />
     <meta
       property="og:description"
@@ -24,7 +24,8 @@
     <link
       rel="preload"
       as="image"
-      href="assets/images/work-01-thumb.webp"
+      fetchpriority="high"
+      href="assets/images/work-08-thumb.webp"
       type="image/webp"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -32,198 +33,154 @@
   </head>
   <body>
     <a class="skip-link" href="#works">跳到作品</a>
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol viewBox="0 0 24 24" id="arrow"><path d="M2 12h19M13 4l8 8-8 8"/></symbol>
+      <symbol viewBox="0 0 24 24" id="open"><path d="M4 20 20 4M6 4h14v14"/></symbol>
+      <symbol viewBox="0 0 24 24" id="grid">
+        <path fill="currentColor" stroke="none" d="M2 2h8v8H2zm12 0h8v8h-8zM2 14h8v8H2zm12 0h8v8h-8z"/>
+      </symbol>
+      <symbol viewBox="0 0 24 24" id="list"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+      <symbol viewBox="0 0 24 24" id="close"><path d="M4 4l16 16M4 20 20 4"/></symbol>
+      <symbol viewBox="0 0 24 24" id="link">
+        <path d="m10 7 3-3a5 5 0 1 1 7 7l-3 3M7 10l-3 3a5 5 0 1 0 7 7l3-3M8 16l8-8"/>
+      </symbol>
+    </svg>
 
-    <header class="site-header" data-header>
-      <a class="wordmark" href="#top" aria-label="返回首页">
-        <span class="wordmark-mark">W<span>.</span></span>
-        <span class="wordmark-text">Selected<br />Works</span>
-      </a>
-
-      <button
-        class="menu-toggle"
-        type="button"
-        aria-label="打开导航"
-        aria-expanded="false"
-        aria-controls="site-nav"
-        data-menu-toggle
-      >
-        <span></span><span></span>
-      </button>
-
-      <nav class="site-nav" id="site-nav" aria-label="主导航" data-nav>
-        <a href="#works">作品</a>
-        <a href="#profile">简介</a>
-        <a href="#details">信息</a>
-      </nav>
-
-      <p class="header-edition">Portfolio / 2026</p>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="wordmark" href="#top" aria-label="返回封面">
+          <span class="mark">W.</span><span data-author></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="site-nav">
+          <span></span><span></span>
+        </button>
+        <nav id="site-nav" aria-label="主导航">
+          <a href="#top" aria-current="location">封面</a>
+          <a href="#works">作品</a>
+          <a href="#profile">关于</a>
+        </nav>
+      </div>
     </header>
 
     <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-gridline" aria-hidden="true"></div>
-
-        <div class="hero-copy">
-          <p class="eyebrow reveal">商业视觉作品选集 <span>2026</span></p>
-          <h1 id="hero-title" class="hero-title reveal">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="masthead">
+          <p class="eyebrow">商业视觉作品选集 <span>2026</span></p>
+          <h1 id="hero-title" lang="en">
             <span>Selected</span>
-            <span class="accent-line">Works<sup>20</sup></span>
+            <span class="second-line"><i>Works</i><sup data-total></sup></span>
           </h1>
-          <div class="hero-summary reveal">
-            <p>
-              从餐饮风味到旅行叙事，<br />
-              以鲜明构图与清晰信息层级，<br />
-              构建有记忆点的商业画面。
-            </p>
-            <span class="hero-summary-en">Flavor · Product<br />Travel · Lifestyle</span>
-          </div>
         </div>
 
-        <div class="hero-collage" aria-label="精选作品预览" data-hero-collage>
-          <figure class="hero-card hero-card-a reveal">
-            <img
-              src="assets/images/work-01-thumb.webp"
-              alt="海风入席餐饮视觉"
-              width="654"
-              height="1100"
-              fetchpriority="high"
-            />
-            <figcaption>Flavor / 01</figcaption>
-          </figure>
-          <figure class="hero-card hero-card-b reveal">
-            <img
-              src="assets/images/work-03-thumb.webp"
-              alt="科技美护产品视觉"
-              width="612"
-              height="1100"
-              fetchpriority="high"
-            />
-            <figcaption>Product / 02</figcaption>
-          </figure>
-          <figure class="hero-card hero-card-c reveal">
-            <img
-              src="assets/images/work-15-thumb.webp"
-              alt="摩洛哥旅行视觉"
-              width="733"
-              height="1100"
-              fetchpriority="high"
-            />
-            <figcaption>Travel / 03</figcaption>
-          </figure>
+        <div class="directory">
+          <div class="chapters" role="group" aria-label="选择封面"></div>
+          <a class="browse" href="#works">
+            <svg aria-hidden="true"><use href="#grid"/></svg>浏览全部作品
+          </a>
         </div>
 
-        <div class="hero-index reveal" aria-label="作品统计">
-          <div><strong>04</strong><span>Project<br />Groups</span></div>
-          <div><strong>20</strong><span>Selected<br />Pieces</span></div>
-        </div>
-
-        <a class="scroll-cue" href="#works">
-          <span>向下浏览</span>
-          <i aria-hidden="true"></i>
-        </a>
-      </section>
-
-      <section class="intro" id="profile" aria-labelledby="intro-title">
-        <p class="section-label reveal">01 / Profile</p>
-        <div class="intro-copy">
-          <h2 id="intro-title" class="reveal">
-            设计不只是让信息<br />
-            <em>被看见</em>，更要让它<br />
-            被理解、被记住。
-          </h2>
-          <div class="intro-detail reveal">
-            <p>
-              20 件商业视觉作品围绕风味、产品、目的地与生活方式展开，
-              通过图像叙事、色彩氛围和清晰的信息层级建立鲜明识别。
-            </p>
-            <ul aria-label="设计领域">
-              <li>餐饮与风味传播</li>
-              <li>产品与品牌视觉</li>
-              <li>旅行与目的地叙事</li>
-              <li>运动与生活方式</li>
-            </ul>
-          </div>
+        <div class="feature">
+          <button type="button" class="cover" aria-haspopup="dialog">
+            <span class="board">
+              <img src="assets/images/work-08-thumb.webp" width="732" height="1100"
+                   alt="青梅醒夏" fetchpriority="high" decoding="sync" />
+            </span>
+            <span class="legend">
+              <strong aria-live="polite">青梅醒夏</strong>
+              <span class="swatches" aria-hidden="true"></span>
+              <span class="detail-link">查看细节 <svg aria-hidden="true"><use href="#open"/></svg></span>
+            </span>
+          </button>
+          <button class="retry cover-retry" type="button" hidden>封面加载失败，重试</button>
         </div>
       </section>
 
-      <section class="work-section" id="works" aria-labelledby="works-title">
-        <div class="work-heading reveal">
-          <p class="section-label">02 / Selected Projects</p>
-          <h2 id="works-title">精选项目</h2>
-          <p>点击任意作品可查看大图</p>
-        </div>
-
-        <div class="filter-wrap" data-filter-wrap>
-          <div class="filters" role="group" aria-label="筛选作品">
-            <button class="is-active" type="button" data-filter="all" aria-pressed="true">
-              全部 <span>04</span>
+      <section class="work-section wrap" id="works" aria-labelledby="works-title">
+        <div class="work-heading">
+          <h2 id="works-title">作品</h2>
+          <div class="filters" role="group" aria-label="筛选作品"></div>
+          <div class="modes" role="group" aria-label="作品排版">
+            <button type="button" data-mode="overview" aria-pressed="true">
+              <svg aria-hidden="true"><use href="#grid"/></svg>总览
             </button>
-            <button type="button" data-filter="flavor" aria-pressed="false">
-              风味 <span>01</span>
-            </button>
-            <button type="button" data-filter="product" aria-pressed="false">
-              产品 <span>01</span>
-            </button>
-            <button type="button" data-filter="travel" aria-pressed="false">
-              旅行 <span>01</span>
-            </button>
-            <button type="button" data-filter="lifestyle" aria-pressed="false">
-              生活方式 <span>01</span>
+            <button type="button" data-mode="groups" aria-pressed="false">
+              <svg aria-hidden="true"><use href="#list"/></svg>分组
             </button>
           </div>
         </div>
-
-        <div class="project-list" data-project-list></div>
-
-        <noscript>
-          <p class="noscript-note">请启用 JavaScript 以浏览完整作品集。</p>
-        </noscript>
+        <p class="sr-only" data-results aria-live="polite"></p>
+        <div class="project-list" data-layout="overview"></div>
+        <noscript>请启用 JavaScript 以浏览完整作品集。</noscript>
       </section>
 
-      <section class="details" id="details" aria-labelledby="details-title">
-        <p class="section-label reveal">03 / Details</p>
-        <div class="details-grid">
-          <h2 id="details-title" class="reveal">视觉系统，<br />服务真实场景。</h2>
-          <p class="details-lead reveal">
-            每一个主题都有自己的情绪与阅读节奏。作品从商业信息出发，
-            用画面氛围、字体关系与色彩对比把卖点转化为直观感受。
-          </p>
-          <div class="service-list reveal">
-            <div><span>01</span><strong>风味传播</strong><small>Flavor Stories</small></div>
-            <div><span>02</span><strong>产品视觉</strong><small>Product Visuals</small></div>
-            <div><span>03</span><strong>旅行叙事</strong><small>Travel Stories</small></div>
-            <div><span>04</span><strong>生活方式</strong><small>Active Lifestyle</small></div>
-          </div>
+      <section class="about wrap" id="profile" aria-labelledby="about-title">
+        <div id="details">
+          <h2 id="about-title">关于</h2>
+          <p><span data-author></span> 的商业视觉作品选集，收录 <span data-total></span> 件概念设计。海报中的品牌、活动与价格均为设计示意。</p>
         </div>
-      </section>
-
-      <section class="closing" aria-labelledby="closing-title">
-        <div class="closing-orbit" aria-hidden="true"><span>20</span></div>
-        <p class="section-label reveal">End / Selected Works</p>
-        <h2 id="closing-title" class="reveal">让作品<br /><em>继续发生。</em></h2>
-        <a class="back-top reveal" href="#top">回到顶部 <span aria-hidden="true">↗</span></a>
+        <div class="fields"></div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <p>Selected Works / Visual Design Portfolio</p>
-      <p>Flavor · Product · Travel · Lifestyle</p>
-      <p>© <span data-year>2026</span></p>
+    <footer class="wrap">
+      <div class="closing">
+        <h2>让作品<br />继续发生。</h2>
+        <div class="actions">
+          <a hidden data-contact>联系设计师 <svg aria-hidden="true"><use href="#open"/></svg></a>
+          <button type="button" data-copy>
+            <span aria-live="polite">复制作品集链接</span><svg aria-hidden="true"><use href="#link"/></svg>
+          </button>
+          <input type="text" readonly hidden aria-label="作品集链接，可手动复制" />
+          <a href="#top">回到顶部 <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="credit"><span>© <span data-author></span></span><span lang="en">Selected Works</span></div>
     </footer>
 
-    <dialog class="viewer" data-viewer aria-labelledby="viewer-title">
-      <div class="viewer-backdrop" data-viewer-backdrop></div>
+    <dialog class="viewer" aria-labelledby="viewer-title">
       <div class="viewer-panel">
         <div class="viewer-toolbar">
-          <p><span data-viewer-index>01 / 20</span><strong id="viewer-title" data-viewer-title></strong></p>
-          <button type="button" data-viewer-close aria-label="关闭大图">关闭 ×</button>
+          <p aria-live="polite" aria-atomic="true">
+            <span data-viewer-index></span><strong id="viewer-title"></strong>
+          </p>
+          <button type="button" data-viewer-close aria-label="关闭大图" autofocus>
+            <span>关闭</span><svg aria-hidden="true"><use href="#close"/></svg>
+          </button>
         </div>
-        <div class="viewer-stage">
-          <button class="viewer-arrow viewer-prev" type="button" data-viewer-prev aria-label="上一张">←</button>
-          <img data-viewer-image src="" alt="" />
-          <button class="viewer-arrow viewer-next" type="button" data-viewer-next aria-label="下一张">→</button>
+
+        <div class="viewer-content">
+          <div class="viewer-stage">
+            <img data-viewer-image alt="" draggable="false" />
+            <span class="load-status" role="status"></span>
+            <button class="retry" type="button" hidden>高清图加载失败，重试</button>
+          </div>
+          <aside class="observation" id="observation" aria-labelledby="note-title" hidden>
+            <h2 id="note-title">设计观察</h2>
+            <h3></h3>
+            <p></p>
+            <div class="crop"></div>
+          </aside>
         </div>
-        <p class="viewer-caption" data-viewer-caption></p>
+
+        <div class="viewer-footer">
+          <p class="viewer-caption"></p>
+          <div class="controls">
+            <button type="button" data-viewer-prev aria-label="上一张">
+              <svg class="left" aria-hidden="true"><use href="#arrow"/></svg>
+            </button>
+            <button type="button" data-zoom aria-pressed="false">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M6.5 10h7"/><path class="plus" d="M10 6.5v7"/>
+              </svg><span>查看细节</span>
+            </button>
+            <button type="button" data-viewer-next aria-label="下一张">
+              <svg aria-hidden="true"><use href="#arrow"/></svg>
+            </button>
+          </div>
+          <button type="button" data-observe aria-controls="observation" aria-expanded="false" hidden>
+            设计观察 <span aria-hidden="true"></span>
+          </button>
+        </div>
       </div>
     </dialog>
 
